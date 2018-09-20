@@ -30,5 +30,5 @@ We were able to establish the following goals:
 1. Our pi boots and runs the vehicle-detection program by itself. It takes images every 30 seconds and then processes each image using our algorithm to make detections. 
 2. The program also outputs a text files with the timestamp, number of detections and type of detections. 
 
-### [PLOT] Number of Cars vs. Time (s)
+### Number of Cars vs. Time (s)
 ![](https://s3.amazonaws.com/filestoragesoon/result.png)
